@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#5d1c6a">
+  <meta name="description" content="Portfolio of Tanisha Krishnamurthi — AI and ML engineering, software development and cloud projects.">
+  <title>Tanisha Krishnamurthi | AI & ML Portfolio</title>
+  <link rel="icon" href="assets/images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body data-page="home">
+  <a href="#main" class="skip-link">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-inner container">
+        <div class="hero-copy">
+          <div class="overline"><span class="dot"></span> AI / ML ENGINEERING</div>
+          <h1>Hello there,<br><span class="gradient-text">I’m Tanisha Krishnamurthi.</span></h1>
+          <p class="intro" id="hero-description"></p>
+          <div class="buttons">
+            <a class="button primary" href="#projects">Explore projects <span aria-hidden="true">↗</span></a>
+            <a class="button secondary" id="hero-resume" download>Download Resume <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-links" id="hero-links"></div>
+        </div>
+        <div class="hero-visual" id="hero-visual">
+          <canvas id="neural-canvas" aria-hidden="true"></canvas>
+          <div class="orbit-center" id="profile-portrait" aria-label="Profile photo placeholder"><span>TK</span></div>
+          <div class="orbit-label orbit-top">AGENTIC AI</div>
+          <div class="orbit-label orbit-left">NLP</div>
+          <div class="orbit-label orbit-right">CLOUD</div>
+          <div class="orbit-label orbit-bottom">DEEP LEARNING</div>
+        </div>
+      </div>
+      <div class="container hero-bottom"><span><i class="small-dot"></i> AI · ENGINEERING · EXPLORATION</span><a href="#about">Scroll to explore ↓</a></div>
+    </section>
+    <section class="section container" id="about">
+      <div class="section-heading"><span class="eyebrow">About me</span><h2>Curiosity meets engineering.</h2></div>
+      <div class="about-grid">
+        <div class="about-copy"><p id="about-text"></p><p>My work explores how AI can solve practical problems, from document understanding and language applications to multi-agent workflows and software infrastructure.</p></div>
+        <div class="panel education" id="education-card"></div>
+      </div>
+    </section>
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading"><span class="eyebrow">Technical toolkit</span><h2>Technologies I work with.</h2></div>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+    <section class="section container" id="projects">
+      <div class="project-field" id="project-field" aria-hidden="true"><canvas id="project-neural-canvas"></canvas></div>
+      <div class="project-heading">
+        <div class="section-heading"><span class="eyebrow">Selected work</span><h2>From ideas to <span class="gradient-text">systems.</span></h2><p>Explore the problem, the engineering, and the implementation behind each project.</p></div>
+        <a class="text-link" id="all-repos" target="_blank" rel="noopener noreferrer">All repositories ↗</a>
+      </div>
+      <div class="filters" id="project-filters" aria-label="Filter projects"></div>
+      <div class="project-grid" id="project-grid"></div>
+    </section>
+    <section class="section experience-section" id="experience">
+      <div class="container">
+        <div class="section-heading"><span class="eyebrow">Career & leadership</span><h2>Learning in the real world.</h2></div>
+        <div class="experience-grid"><div class="timeline" id="experience-list"></div><div class="panel leadership" id="leadership-card"></div></div>
+      </div>
+    </section>
+    <section class="section container" id="certifications">
+      <div class="section-heading"><span class="eyebrow">Certifications</span><h2>Continuous learning.</h2></div>
+      <div id="certificate-card"></div>
+    </section>
+    <section id="contact" class="container contact-section">
+      <div class="contact-panel"><span class="eyebrow">Get in touch</span><h2>Let's build something<br><span class="gradient-text">intelligent.</span></h2><p>Explore my work or connect with me professionally.</p><div id="contact-links" class="buttons"></div><div id="contact-details" class="contact-details"></div></div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <noscript><p class="container">Please enable JavaScript to display the interactive portfolio.</p></noscript>
+</body>
+</html>
